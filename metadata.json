@@ -1,0 +1,6 @@
+{
+  "name": "VS 3D チンチロリン - 2人対戦ダイスバトル",
+  "description": "物理演算3Dサイコロを転がす2人対戦チンチロ。画面分割でいつでも3回までサイコロを振って熱い駆け引き！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
